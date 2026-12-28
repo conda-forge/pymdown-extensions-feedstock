@@ -1,5 +1,5 @@
 {% set name = "pymdown-extensions" %}
-{% set version = "14.0.1" %}
+{% set version = "14.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pymdown_extensions/pymdown_extensions-{{ version }}.tar.gz
-  sha256: 5fd246a805a10c0e79f3ef3b9348c06d6554800d02e782b3434c28b7df892331
+  sha256: 631014f666999ef18724be596a808ed0e88a3b3d44c7fb160048ba031ce8dcbe
 
 build:
   number: 0
@@ -21,7 +21,7 @@ requirements:
     - hatchling >=0.21.1
   run:
     - python >={{ python_min }}
-    - markdown >=3.10.3
+    - markdown >=3.11.0
     - pyyaml
 
 test:
